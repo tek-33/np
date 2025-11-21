@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Olympus Eternal — Divine Greek Landing</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=DM+Serif+Display&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* ===== GLOBAL ===== */
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0a0a12;
+            color: #f5e9d0;
+            font-family: 'DM Serif Display', serif;
+            overflow-x: hidden;
+        }
+
+        /* GOLD GLOW TEXT */
+        .gold {
+            color: #f8e6b5;
+            text-shadow: 0 0 15px rgba(255, 215, 130, 0.8), 0 0 40px rgba(255, 215, 130, 0.4);
+        }
+
+        /* ===== HERO SECTION ===== */
+        header {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1582582494700-10e8b121d10b?auto=format&fit=crop&w=2100&q=80') no-repeat center/cover;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        header::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(3px);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            animation: fadeIn 2.2s ease;
+            max-width: 800px;
+            padding: 20px;
+        }
+
+        .hero-title {
+            font-family: 'Cinzel', serif;
+            font-size: 4.5rem;
+            font-weight: 900;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        .hero-desc {
+            font-size: 1.35rem;
+            color: #e9dcc3;
+            line-height: 1.7;
+        }
+
+        /* LIGHT BEAMS */
+        .light-beam {
+            position: absolute;
+            top: -10%;
+            left: 50%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255, 230, 150, 0.4) 0%, rgba(255, 230, 150, 0) 70%);
+            transform: translateX(-50%);
+            filter: blur(40px);
+            animation: pulse 6s infinite ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            100% {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 0.4;
+            }
+
+            50% {
+                opacity: 0.8;
+            }
+        }
+
+        /* ===== SECTION TITLES ===== */
+        .section {
+            padding: 100px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .section-title {
+            font-family: 'Cinzel', serif;
+            font-size: 3rem;
+            margin-bottom: 25px;
+        }
+
+        /* ===== CARDS ===== */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 28px;
+            padding: 20px 40px;
+        }
+
+        .card {
+            background: linear-gradient(180deg, #1b1b27 0%, #16161f 100%);
+            border-radius: 20px;
+            padding: 30px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(212, 175, 55, 0.35);
+            box-shadow: 0 0 50px rgba(212, 175, 55, 0.25);
+            transition: 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card:hover {
+            transform: translateY(-12px) scale(1.03);
+            box-shadow: 0 0 70px rgba(255, 220, 120, 0.45);
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            top: -30%;
+            left: -30%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(255, 230, 150, 0.4) 0%, rgba(255, 230, 150, 0) 70%);
+            filter: blur(50px);
+            transition: 0.4s;
+        }
+
+        .card:hover::before {
+            top: -10%;
+            left: -10%;
+            opacity: 0.9;
+        }
+
+        .card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 10px;
+            color: #f8e6b5;
+        }
+
+        .card p {
+            font-size: 1.1rem;
+            color: #e3d5b6;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            padding: 40px;
+            text-align: center;
+            background: #0d0d16;
+            border-top: 1px solid rgba(212, 175, 55, 0.3);
+            color: #d9cfbb;
+            font-size: 1rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO -->
+    <header>
+        <div class="light-beam"></div>
+        <div class="hero-content">
+            <h1 class="hero-title gold">GREEK DEITY</h1>
+            <p class="hero-desc">อาณาจักรแห่งเทพเจ้ากรีก
+            </p>
+        </div>
+    </header>
+
+    <!-- GODS SECTION -->
+    <section class="section">
+        <h2 class="section-title gold">เทพผู้ปกครองโอลิมปัส</h2>
+        <div class="cards">
+
+            <div class="card">
+                <h3>⚡ Zeus</h3>
+                <p>มหาเทพผู้ควบคุมท้องฟ้า สายฟ้า และความยุติธรรม</p>
+            </div>
+
+            <div class="card">
+                <h3>🌊 Poseidon</h3>
+                <p>ผู้กุมอำนาจแห่งมหาสมุทร แผ่นดินไหว และม้า</p>
+            </div>
+
+            <div class="card">
+                <h3>🔥 Hades</h3>
+                <p>เจ้าแห่งยมโลก ผู้อยู่เหนือความตายและสมบัติใต้ดิน</p>
+            </div>
+
+            <div class="card">
+                <h3>🦉 Athena</h3>
+                <p>เทพีแห่งปัญญา กลยุทธ์ และชัยชนะในสงคราม</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        © 2025 Olympus Eternal — Greek Divine Theme for Google Sites
+    </footer>
+
+</body>
+
+</html>
